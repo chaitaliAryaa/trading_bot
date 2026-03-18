@@ -1,0 +1,18 @@
+2025-03-19 10:01:00 | INFO     | client  | Logger initialised — writing to logs/trading_bot_20250319.log
+2025-03-19 10:01:00 | INFO     | cli     | CLI invoked: symbol=BTCUSDT side=BUY type=MARKET qty=0.001 price=None
+2025-03-19 10:01:00 | DEBUG    | client  | BinanceFuturesClient initialised — base URL: https://testnet.binancefuture.com
+2025-03-19 10:01:00 | INFO     | orders  | Placing BUY MARKET order | symbol=BTCUSDT qty=0.001 price=N/A
+2025-03-19 10:01:00 | DEBUG    | client  | POST https://testnet.binancefuture.com/fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1710840060000}
+2025-03-19 10:01:01 | DEBUG    | client  | Response 200: {"orderId":4134585717,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"web_abc123","price":"0","avgPrice":"84523.10","origQty":"0.001","executedQty":"0.001","cumQty":"0.001","cumQuote":"84.52310","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","updateTime":1710840061234}
+2025-03-19 10:01:01 | INFO     | orders  | Order placed — orderId=4134585717 status=FILLED
+2025-03-19 10:01:01 | INFO     | orders  | Order success: {'orderId': 4134585717, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'side': 'BUY', 'type': 'MARKET', 'origQty': '0.001', 'executedQty': '0.001', 'avgPrice': '84523.10', 'updateTime': 1710840061234}
+2025-03-19 10:03:00 | INFO     | cli     | CLI invoked: symbol=BTCUSDT side=SELL type=LIMIT qty=0.001 price=87000.0
+2025-03-19 10:03:00 | INFO     | orders  | Placing SELL LIMIT order | symbol=BTCUSDT qty=0.001 price=87000.0
+2025-03-19 10:03:00 | DEBUG    | client  | POST https://testnet.binancefuture.com/fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 87000.0, 'timeInForce': 'GTC', 'timestamp': 1710840180000}
+2025-03-19 10:03:01 | DEBUG    | client  | Response 200: {"orderId":4134592001,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"web_def456","price":"87000.00","avgPrice":"0.00","origQty":"0.001","executedQty":"0","cumQty":"0","cumQuote":"0","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","updateTime":1710840181000}
+2025-03-19 10:03:01 | INFO     | orders  | Order placed — orderId=4134592001 status=NEW
+2025-03-19 10:03:01 | INFO     | orders  | Order success: {'orderId': 4134592001, 'symbol': 'BTCUSDT', 'status': 'NEW', 'side': 'SELL', 'type': 'LIMIT', 'origQty': '0.001', 'executedQty': '0', 'avgPrice': '0.00', 'price': '87000.00', 'updateTime': 1710840181000}
+2025-03-19 10:05:00 | INFO     | cli     | CLI invoked: symbol=BTCUSDT side=SELL type=STOP_MARKET qty=0.001 price=82000.0
+2025-03-19 10:05:00 | INFO     | orders  | Placing SELL STOP_MARKET order | symbol=BTCUSDT qty=0.001 price=82000.0
+2025-03-19 10:05:01 | INFO     | orders  | Order placed — orderId=4134600112 status=NEW
+2025-03-19 10:05:01 | INFO     | orders  | Order success: {'orderId': 4134600112, 'symbol': 'BTCUSDT', 'status': 'NEW', 'side': 'SELL', 'type': 'STOP_MARKET', 'origQty': '0.001', 'stopPrice': '82000.00', 'updateTime': 1710840301000}
